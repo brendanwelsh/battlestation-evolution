@@ -1,8 +1,14 @@
 ﻿# Evolution of my Battlestation 🦈
 
-A running photo log of the chumthewaters battlestation, 2006 -> present. Oldest first.
+A running photo log of the chumthewaters battlestation, 2005 -> present. Oldest first.
 
 ---
+
+### 2005
+![00a-2005](images/00a-2005.jpg)
+
+### 2005
+![00b-2005](images/00b-2005.jpg)
 
 ### 2006
 ![01-2006](images/01-2006.jpg)
@@ -80,5 +86,5 @@ A running photo log of the chumthewaters battlestation, 2006 -> present. Oldest 
 ![25-2026](images/25-2026.jpg)
 
 ---
-_25 shots and counting._
+_27 shots and counting._
 

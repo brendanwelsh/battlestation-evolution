@@ -6,7 +6,7 @@ $imgDir = Join-Path $root 'images'
 $imgs = Get-ChildItem $imgDir -File | Where-Object { $_.Extension -match '(?i)\.(jpe?g|png|gif|webp)$' } | Sort-Object Name
 $nl = "`r`n"
 $md = "# Evolution of my Battlestation " + [char]0xD83E + [char]0xDD88 + $nl + $nl
-$md += "A running photo log of the chumthewaters battlestation, 2006 -> present. Oldest first." + $nl + $nl
+$md += "A running photo log of the chumthewaters battlestation, 2005 -> present. Oldest first." + $nl + $nl
 $md += "---" + $nl + $nl
 foreach ($f in $imgs) { $yr=""; if($f.BaseName -match '(\d{4})'){ $yr=$matches[1] }; $md += ("### " + $yr) + $nl + ("![" + $f.BaseName + "](images/" + $f.Name + ")") + $nl + $nl }
 $md += "---" + $nl + ("_" + $imgs.Count + " shots and counting._") + $nl
